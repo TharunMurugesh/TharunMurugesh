@@ -4,7 +4,7 @@
 
 **Backend engineer building applied AI systems**
 
-B.Tech CSE, Presidency University, Bengaluru · Class of 2028 · CGPA 8.99
+B.Tech CSE, Presidency University, Bengaluru · Class of 2028
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=flat-square&logo=vercel&logoColor=white)](https://tharunm-portfolio.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tharunmurugesh/)
@@ -39,7 +39,7 @@ More on my [portfolio](https://tharunm-portfolio.vercel.app).
 
 **B.Tech, Computer Science and Engineering**
 Presidency University, Bengaluru
-3rd year · Expected graduation 2028 · CGPA 8.99
+3rd year · Expected graduation 2028
 
 <br/>
 
